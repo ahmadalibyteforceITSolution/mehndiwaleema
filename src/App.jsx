@@ -159,14 +159,14 @@ export default function App() {
         <section className="section-container blessing-section">
           <div className="blessing-box">
             <p className="blessing-arabic" lang="ar" dir="rtl">
-              Ø¨ÙŽØ§Ø±ÙŽÙƒÙŽ Ø§Ù„Ù„ÙŽÙ‘Ù‡Ù Ù„ÙŽÙƒÙÙ…ÙŽØ§ ÙˆÙŽØ¨ÙŽØ§Ø±ÙŽÙƒÙŽ Ø¹ÙŽÙ„ÙŽÙŠÙ’ÙƒÙÙ…ÙŽØ§ ÙˆÙŽØ¬ÙŽÙ…ÙŽØ¹ÙŽ Ø¨ÙŽÙŠÙ’Ù†ÙŽÙƒÙÙ…ÙŽØ§ ÙÙÙŠ Ø®ÙŽÙŠÙ’Ø±Ù
+              بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
             </p>
             <p className="blessing-translation">
-              â€œMay Allah bless both of you, shower His blessings upon you, and unite you in
-              goodness.â€
+              “May Allah bless both of you, shower His blessings upon you, and unite you in
+              goodness.”
             </p>
             <p className="blessing-family">
-              With love &amp; prayers â€”{' '}
+              With love &amp; prayers —{' '}
               <strong>The Family of Mr. &amp; Mrs. Akhtar Bhutta (Late)</strong>
             </p>
 
@@ -196,7 +196,7 @@ export default function App() {
         {/* Footer */}
         <footer className="invitation-footer">
           <p className="footer-monogram">B &amp; S</p>
-          <p className="footer-names">M. Bilal &amp; Sana Nazeer Â· January 2027 Â· Lahore</p>
+          <p className="footer-names">M. Bilal &amp; Sana Nazeer · January 2027 · Lahore</p>
 
           <div className="footer-tools">
             <button
@@ -281,4 +281,3 @@ export default function App() {
     </div>
   );
 }
-
