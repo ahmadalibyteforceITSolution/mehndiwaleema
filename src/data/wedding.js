@@ -17,7 +17,7 @@ export const WEDDING_DATA = {
   customMusicUrl: '/wedding-music.mp3?v=3',
   contacts: [
     { name: 'Arshad Ali', phones: ['03014370342'] },
-    { name: 'Ahsan Javaid', phones: ['03036663223', '03224136390'] },
+    { name: 'Ahsan Javaid', phones: ['03036663223'] },
     { name: 'Mohsin Bhutta', phones: ['03201010167'] },
     { name: 'M. AbuBakar', phones: ['03206235743'] },
   ],
@@ -47,10 +47,10 @@ export const WEDDING_DATA = {
       day: 'Sunday',
       date: '3 January 2027',
       isoStart: '20270103T190000',
-      isoEnd: '20270103T223000',
+      isoEnd: '20270103T220000',
       accent: 'walima',
       schedule: [
-        { label: 'Reception', time: '7:00 PM' },
+        { label: 'Timings', time: '7:00 PM – 10:00 PM' },
         { label: 'Dinner', time: '8:30 PM' },
       ],
       venueName: '7 Star Event Complex',
