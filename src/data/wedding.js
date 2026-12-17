@@ -14,7 +14,7 @@ export const WEDDING_DATA = {
   dateRange: '01 & 03 January 2027',
   city: 'Lahore, Pakistan',
   countdownTarget: '2027-01-01T18:30:00+05:00',
-  customMusicUrl: '/wedding-music.mp3?v=3',
+  customMusicUrl: '/wedding-music.mp3?v=4',
   contacts: [
     { name: 'Arshad Ali', phones: ['03014370342'] },
     { name: 'Ahsan Javaid', phones: ['03036663223'] },
